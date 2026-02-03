@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>Booking | Cozyleaf Experience Center</title>
+        <link rel="stylesheet" href="css/style.css"/>
+    </head>
+
+    <body>
+
+        <header class="site-header">
+        <div class="container">
+            <nav class="navbar" aria-label="Main Navigation">
+                <a class="logo" href="index.html">Cozyleaf Experience Center</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="contact.html" aria-current="page">Booking</a></li>
+                </ul>
+            </nav>
+        </div>
+        </header>
+
+
+        <main>
+            <section class="section">
+                <div class="container">
+                    <div class="section-head">
+                    <h2>Book a Visit</h2>
+                    <p class="sub">
+                        Use this form to request a pop-up visit, demo session, or exhibition walkthrough.
+                    </p>
+                    </div>
+
+                    <form class="form" action="#" method="post">
+                        <div class="form-row">
+                            <div class="field">
+                                <label for="name">Name</label>
+                                <input id="name" name="name" type="text" placeholder="Your name" required/>
+                            </div>
+
+                            <div class="field">
+                                <label for="email">Email</label>
+                                <input id="email" name="email" type="email" placeholder="you@example.com" required />
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="field">
+                                <label for="type">Inquiry Type</label>
+                                <select id="type" name="type" required>
+                                    <option value="">Select one</option>
+                                    <option>Pop-up Visit</option>
+                                    <option>Live Demo + Q&A</option>
+                                    <option>Exhibit Walkthrough</option>
+                                    <option>Partnership / Press</option>
+                                </select>
+                            </div>
+
+                            <div class="field">
+                                <label for="date">Preferred Date</label>
+                                <input id="date" name="date" type="date"/>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Tell us what you want to see or ask..." required></textarea>
+                        </div>
+
+                        <div class="form-actions">
+                            <button class="btn submit primary" type="submit">Submit Request</button>
+                        </div>
+
+                        <p class="sub helper-link">
+                            Want to view the schedule first?
+                            <a href="events.html#schedule">Go to Schedule Table</a>
+                        </p>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="container">
+                <div class="foot">
+                    <span>© 2026 CozyLeaf Experience Center</span>
+                    <span>
+                        <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram</a>
+                        &nbsp;·&nbsp;
+                        <a href="https://www.youtube.com/" target="_blank" rel="noreferrer">YouTube</a>
+                    </span>
+                </div>
+            </div>
+        </footer>
+        
+
+    </body>
+</html>

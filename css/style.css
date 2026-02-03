@@ -1,0 +1,487 @@
+/* =========================
+   CozyLeaf Experience Center
+   Multi-page Event Center
+========================= */
+
+/* Base */
+* {box-sizing: border-box;}
+
+:root {
+    --bg: #ffffff;
+    --surface: #f8f8f8;
+    --card: #ffffff;
+    --ink: #111;
+    --muted: #4b5563;
+    --dark: #222;
+    --accent: #a4e1d5;
+    --accent-2: #fff4a4;
+    --accent-3: #81b8ad;
+    --border: rgba(17,17,17,0.12);
+    --shadow: 0px 10px 24px rgba(17,17,17,0.08);
+    --radius: 16px;
+    --container: 1100px;
+}
+
+html, body { height: 100%; }
+
+body{
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background: var(--bg);
+    color: var(--ink);
+}
+
+main{
+    flex: 1;
+}
+
+img{
+    max-width: 100%;
+    display: block;
+}
+
+a{
+    color: inherit;
+}
+
+/* Layout container */
+.container{
+    width: min(var(--container), 92%);
+    margin: 0 auto;
+}
+
+/* =========================
+   Header / Nav
+========================= */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #2c302f;
+    gap: 16px;
+    padding: 12px 0;
+}
+
+.logo{
+    text-decoration: none;
+    font-weight: 800;
+    letter-spacing: 0.2px;
+}
+
+.nav-links{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.nav-links a{
+    text-decoration: none;
+    padding: 8px 8px;
+    border-radius: 12px;
+    transition: background-color .15s ease, transform .15s ease;
+}
+
+.nav-links a:hover,
+.nav-links a:focus{
+    background: rgba(147,207,195,0.22);
+    outline: none;
+}
+
+.nav-links a:active {
+    transform: translateY(1px);
+}
+
+/* =========================
+   Sections
+========================= */
+.section{
+    padding: 70px 0;
+}
+
+.section.alt{
+    background: var(--surface);
+}
+
+.section h2{
+    margin:0 0 12px;
+    font-size: 28px;
+    text-align: center;
+}
+
+.sub{
+    margin: 0 auto 26px;
+    text-align:center;
+    color: var(--muted);
+    max-width:780px;
+}
+
+/* =========================
+   Hero
+========================= */
+.hero{
+    padding: 60px 0 20px;
+    background:
+    radial-gradient(900px 400px at 20% 20%, rgba(147,207,195,0.32), transparent 60%),
+    radial-gradient(700px 350px at 80% 10%, rgba(255,244,164,0.35), transparent 55%),
+    #ffffff;
+}
+
+.hero-grid{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap:30px;
+}
+
+.hero h1{
+    margin:0 0 32px;
+    font-size: 40px;
+    line-height: 1.35;
+    max-width:600px;
+
+}
+
+.highlight {
+        color:var(--accent-3);
+    }
+
+.hero p{
+    margin: 0 0 28px;
+    color: var(--muted);
+    max-width:560px;
+}
+
+.hero-actions{
+    display:flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* Buttons (anchors styled as buttons) */
+.btn{
+  display: inline-block;
+  text-decoration: none;
+  border: 1px solid var(--border);
+  background: rgb(255, 255, 255);
+  padding: 8px 10px;
+  border-radius: 30px;
+  transition: transform .15s ease, box-shadow .15s ease, background-color .15s ease;
+}
+
+.btn.primary{
+  background: var(--accent);
+  border-color: rgba(147,207,195,0.7);
+}
+
+.btn:hover,
+.btn:focus{
+  box-shadow: var(--shadow);
+  outline: none;
+  transform: translateY(-1px);
+}
+
+.hero-media{
+width: 500px;
+height: 100%;
+display: block;
+object-fit: cover;
+border-radius:var(--radius);
+overflow:hidden;
+box-shadow:var(--shadow);
+border: 1px solid var(--border);
+}
+
+/* =========================
+   Cards
+========================= */
+.section-head{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.card-grid{
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card{
+    width: 320px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: 0 8px 18px rgba(17,17,17,0.06);
+    transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.card:hover{
+    transform:translateY(-4px);
+    box-shadow: 0 12px 26px rgba(17,17,0.12);
+}
+
+.card img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.pad{
+    padding: 16px;
+}
+
+.card h3{
+    margin: 0;
+    font-size: 18px;
+}
+
+.card p{
+    margin: 5px 0;
+    color: var(--muted);
+    font-size: 14.5px;
+}
+
+/* Back to top spacing (no inline style) */
+.back-to-top {
+    margin-top: 22px;
+}
+
+/* =========================
+   Table (events page use)
+========================= */
+.section.alt{
+    margin: 50px;
+    border-radius: var(--radius);
+    background:
+    radial-gradient(900px 400px at 20% 20%, rgba(147,207,195,0.32), transparent 60%),
+    radial-gradient(700px 350px at 80% 10%, rgba(255,244,164,0.35), transparent 55%),
+    #ffffff;
+}
+
+#schedule.section.alt{
+    background:
+    radial-gradient(900px 400px at 20% 20%, rgba(147,207,195,0.32), transparent 60%),
+    radial-gradient(700px 350px at 80% 10%, rgba(255,244,164,0.35), transparent 55%),
+    #ffffff;
+    border-radius: 30px;
+    box-shadow: 0 8px 18px rgba(17,17,17,0,06);
+}
+
+
+
+.table-wrap{
+    display: flex;
+    justify-content: center;
+    overflow-x:auto;
+    border-radius:var(--radius);
+    border: 1px solid var(--border);
+}
+
+table{
+    margin: 10px;
+    width:100%;
+    border-collapse: collapse;
+    min-width: 760px;
+}
+
+th,td{
+    padding: 8px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+}
+
+th{
+    text-align: left;
+    background: rgba(147,207,195,0.18);
+    font-weight: 700;
+}
+
+.cta-wrap{
+    display: flex;
+    justify-content: center;
+    margin-top: 26px;
+
+}
+
+.cta-inline{
+    display: inline-flex;
+    align-items: center;
+    font-weight: 600;
+    gap: 16px;
+}
+
+
+
+/* Anchor scroll offset */
+#schedule{
+    scroll-margin-top: 200px;
+}
+
+
+/* =========================
+   Form (contact page use)
+========================= */
+.form{
+    max-width: 720px;
+    margin: 0 auto;
+    background-color: white;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px;
+    box-shadow: 0 8px 18px rgba(17,17,17,0.40);
+    background:
+    radial-gradient(900px 400px at 20% 20%, rgba(147,207,195,0.32), transparent 60%),
+    radial-gradient(700px 350px at 80% 10%, rgba(255,244,164,0.35), transparent 55%),
+    #ffffff;
+}
+
+.form-row{
+   display: flex;
+   gap: 12px;
+   flex-wrap: wrap;
+}
+
+.field{
+    flex: 1;
+    min-width: 220px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+.form-actions{
+    display: flex;
+    justify-content: center;
+    margin: 30px;
+}
+
+label{
+    font-weight: 700;
+    font-size: 15px;
+}
+
+input, select, textarea{
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 14px 12px;
+    font: inherit;
+    outline: none;
+}
+
+input:focus, select:focus, textarea:focus{
+    border-color: var(--accent);
+    box-shadow: 0 0 0 2px rgba(171, 243, 229, 0.9);
+}
+
+textarea{
+    min-height: 120px;
+    resize: vertical;
+}
+
+
+/* =========================
+   Footer
+========================= */
+.footer{
+    background:
+    radial-gradient(900px 400px at 20% 20%, rgba(147,207,195,0.32), transparent 60%),
+    radial-gradient(700px 350px at 80% 10%, rgba(255,244,164,0.35), transparent 55%),
+    #ffffff;
+}
+
+.foot{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: center;
+    justify-content: space-between;
+    height:50px;
+}
+
+.footer a{
+    color: #2d2d2d;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+}
+
+.footer a:hover{
+    border-bottom-color: var(--accent)
+}
+
+/* =========================
+   Responsive
+========================= */
+@media (max-width: 900px) {
+    .hero h1{
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .nav-links{
+       flex-wrap: wrap;
+       justify-content: center; 
+    }
+
+    .hero-grid{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-media{
+        width: min(420px, 92%)
+    }
+
+    .hero-actions{
+        justify-content: center;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .hero h1{
+        font-size: 30px;
+    }
+
+    .btn{
+        padding: 10px 12px;
+    }
+
+    .card{
+        width:100%;
+        max-width: 380px;
+    }
+}
+
+@media (min-width: 1920px){
+    .container{
+        width: min(1400px,92%);
+    }
+}
